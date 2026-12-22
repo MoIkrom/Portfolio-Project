@@ -4,13 +4,16 @@
     <meta charset="utf-8" />
     <meta content="width=device-width, initial-scale=1.0" name="viewport" />
 
-    <title>Next Js Collaboration - Portfolio Details</title>
-    <meta content="" name="description" />
+    <title>Tickitz | Movie Ticketing Project - Muhammad Ikram</title>
+    <meta
+      name="description"
+      content="Explore Tickitz, a collaborative Next.js movie ticket booking project with order history and administration features."
+    />
     <meta content="" name="keywords" />
 
     <!-- Favicons -->
-    <link href="assets/img/favicon.png" rel="icon" />
-    <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon" />
+    <link href="assets/img/favicon.svg" rel="icon" type="image/svg+xml" />
+    <link href="assets/img/apple-touch-icon.webp" rel="apple-touch-icon" />
 
     <!-- Google Fonts -->
     <link
@@ -46,7 +49,7 @@
   ======================================================== -->
   </head>
 
-  <body>
+  <body class="project-detail-page">
     <!-- ======= Mobile nav toggle button ======= -->
     <i class="bi bi-list mobile-nav-toggle d-xl-none"></i>
 
@@ -55,7 +58,7 @@
       <div class="d-flex flex-column">
         <div class="profile">
           <img
-            src="assets/img/FotoProfile.png"
+            src="assets/img/FotoProfile.webp"
             alt=""
             class="img-fluid rounded-circle"
           />
@@ -94,16 +97,7 @@
           </div>
         </div>
 
-        <h2
-          style="
-            color: azure;
-            font-size: larger;
-            padding-top: 150px;
-            padding-left: 27px;
-          "
-        >
-          Next Js & Collaboration Project
-        </h2>
+        <p class="project-sidebar-label">Project case study</p>
         <!-- .nav-menu -->
       </div>
     </header>
@@ -114,10 +108,11 @@
       <section id="breadcrumbs" class="breadcrumbs">
         <div class="container">
           <div class="d-flex justify-content-between align-items-center">
-            <h2>Portfolio Details</h2>
+            <h2>Tickitz</h2>
             <ol>
               <li><a href="index.html">Home</a></li>
-              <li>Portfolio Details</li>
+              <li><a href="index.html#portfolio">Portfolio</a></li>
+              <li>Tickitz</li>
             </ol>
           </div>
         </div>
@@ -127,40 +122,38 @@
       <!-- ======= Portfolio Details Section ======= -->
       <section id="portfolio-details" class="portfolio-details">
         <div class="container">
-          <div class="row gy-4">
+          <div class="project-intro">
+            <span class="project-eyebrow">Featured project · 2022</span>
+            <h1>Tickitz</h1>
+            <p>A collaborative movie ticket booking experience built with Next.js.</p>
+          </div>
+
+          <div class="row gy-4 align-items-start">
             <div class="col-lg-8">
-              <div class="portfolio-details-slider swiper">
-                <div class="swiper-wrapper align-items-center">
-                  <div
-                    class="swiper-slide d-flex justify-content-center align-items-center"
-                  >
-                    <div class="container">
-                      <img
-                        src="assets/img/Tickitz/OrderPage.png"
-                        alt=""
-                        width="600px"
-                      />
-                    </div>
+              <div
+                class="portfolio-details-slider project-gallery swiper"
+                role="region"
+                aria-roledescription="carousel"
+                aria-label="Tickitz project gallery"
+              >
+                <div class="swiper-wrapper">
+                  <div class="swiper-slide">
+                    <figure class="project-gallery-figure">
+                      <img src="assets/img/Tickitz/OrderPage.webp" alt="Tickitz movie ticket order page" />
+                      <figcaption>Choose and book a movie</figcaption>
+                    </figure>
                   </div>
-
-                  <div
-                    class="swiper-slide d-flex justify-content-center align-items-center"
-                  >
-                    <img
-                      src="assets/img/Tickitz/ProfilePage.png"
-                      alt=""
-                      width="600px"
-                    />
+                  <div class="swiper-slide">
+                    <figure class="project-gallery-figure">
+                      <img src="assets/img/Tickitz/ProfilePage.webp" alt="Tickitz user profile page" />
+                      <figcaption>Your account</figcaption>
+                    </figure>
                   </div>
-
-                  <div
-                    class="swiper-slide d-flex justify-content-center align-items-center"
-                  >
-                    <img
-                      src="assets/img/Tickitz/Ticket.png"
-                      alt=""
-                      width="600px"
-                    />
+                  <div class="swiper-slide">
+                    <figure class="project-gallery-figure">
+                      <img src="assets/img/Tickitz/Ticket.webp" alt="Tickitz movie ticket screen" />
+                      <figcaption>Ticket details</figcaption>
+                    </figure>
                   </div>
                 </div>
                 <div class="swiper-pagination"></div>
@@ -169,35 +162,51 @@
 
             <div class="col-lg-4">
               <div class="portfolio-info">
-                <h3>Project information</h3>
-                <ul>
-                  <li><strong>Category</strong>: Next Js & Collaboration</li>
-                  <li><strong>Project date</strong>: 30 November 2022</li>
-                  <li>
-                    <strong>Repository Github</strong>: <br /><a
-                      href="https://github.com/Rama-z/Xazam-FE"
-                      target="_blank"
-                      >https://github.com/Rama-z/Xazam-FE</a
-                    >
-                  </li>
-                  <li>
-                    <strong>Project URL</strong>: <br /><a
+                  <span class="project-card-kicker">At a glance</span>
+                  <h2>Project details</h2>
+                  <ul class="project-facts">
+                    <li><span>Category</span><strong>Next.js collaboration</strong></li>
+                    <li><span>Project date</span><strong>30 Nov 2022</strong></li>
+                </ul>
+                  <div class="project-actions">
+                    <a
+                      class="project-action project-action-primary"
                       href="https://xazamtickitz.vercel.app/"
                       target="_blank"
-                      >https://xazamtickitz.vercel.app/</a
+                      rel="noopener noreferrer"
                     >
-                  </li>
-                </ul>
+                      <span>Visit live website</span>
+                      <i class="bx bx-up-right-arrow-alt" aria-hidden="true"></i>
+                    </a>
+                    <a
+                      class="project-action"
+                      href="https://github.com/Rama-z/Xazam-FE"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <span>View source code</span>
+                      <i class="bx bxl-github" aria-hidden="true"></i>
+                    </a>
+                  </div>
               </div>
-              <div class="portfolio-description">
-                <h2>Collaboration Project using Next Js</h2>
+              </div>
+            </div>
+
+            <div class="portfolio-description">
+              <div>
+                <span class="project-card-kicker">About the project</span>
+                <h2>Your next movie night starts here.</h2>
                 <p>
-                  My second collaboration project to build an online movie
-                  ticket booking website. As a Front-End I was assigned to
-                  complete full features for as Order Page, Order History ,
-                  Admin Page.
+                  Tickitz is a collaborative online movie ticket booking project.
+                  I worked on front-end features for ticket orders, order history,
+                  and the admin page.
                 </p>
               </div>
+              <ul class="project-highlights" aria-label="Project features">
+                <li><i class="bx bx-check" aria-hidden="true"></i> Ticket orders</li>
+                <li><i class="bx bx-check" aria-hidden="true"></i> Order history</li>
+                <li><i class="bx bx-check" aria-hidden="true"></i> Admin page</li>
+              </ul>
             </div>
           </div>
         </div>
@@ -210,7 +219,7 @@
     <footer id="footer">
       <div class="container">
         <div class="copyright">
-          &copy; Copyright <strong><span>2023</span></strong>
+          &copy; Copyright <strong><span class="current-year"></span></strong>
         </div>
       </div>
     </footer>

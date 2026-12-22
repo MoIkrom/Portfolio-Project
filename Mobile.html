@@ -4,13 +4,16 @@
     <meta charset="utf-8" />
     <meta content="width=device-width, initial-scale=1.0" name="viewport" />
 
-    <title>Mobile Apps - Portfolio Details</title>
-    <meta content="" name="description" />
+    <title>Gayoe Apps | Mobile Project - Muhammad Ikram</title>
+    <meta
+      name="description"
+      content="Explore Gayoe Apps, a React Native food and beverage ordering app with product browsing, order history, and profile management."
+    />
     <meta content="" name="keywords" />
 
     <!-- Favicons -->
-    <link href="assets/img/favicon.png" rel="icon" />
-    <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon" />
+    <link href="assets/img/favicon.svg" rel="icon" type="image/svg+xml" />
+    <link href="assets/img/apple-touch-icon.webp" rel="apple-touch-icon" />
 
     <!-- Google Fonts -->
     <link
@@ -46,7 +49,7 @@
   ======================================================== -->
   </head>
 
-  <body>
+  <body class="project-detail-page">
     <!-- ======= Mobile nav toggle button ======= -->
     <i class="bi bi-list mobile-nav-toggle d-xl-none"></i>
 
@@ -55,7 +58,7 @@
       <div class="d-flex flex-column">
         <div class="profile">
           <img
-            src="assets/img/FotoProfile.png"
+            src="assets/img/FotoProfile.webp"
             alt=""
             class="img-fluid rounded-circle"
           />
@@ -94,16 +97,7 @@
           </div>
         </div>
 
-        <h2
-          style="
-            color: azure;
-            font-size: larger;
-            padding-top: 150px;
-            padding-left: 27px;
-          "
-        >
-          Mobile Apps Project
-        </h2>
+        <p class="project-sidebar-label">Project case study</p>
         <!-- .nav-menu -->
       </div>
     </header>
@@ -114,10 +108,11 @@
       <section id="breadcrumbs" class="breadcrumbs">
         <div class="container">
           <div class="d-flex justify-content-between align-items-center">
-            <h2>Portfolio Details</h2>
+            <h2>Gayoe Apps</h2>
             <ol>
               <li><a href="index.html">Home</a></li>
-              <li>Portfolio Details</li>
+              <li><a href="index.html#portfolio">Portfolio</a></li>
+              <li>Gayoe Apps</li>
             </ol>
           </div>
         </div>
@@ -127,27 +122,38 @@
       <!-- ======= Portfolio Details Section ======= -->
       <section id="portfolio-details" class="portfolio-details">
         <div class="container">
-          <div class="row gy-4">
+          <div class="project-intro">
+            <span class="project-eyebrow">Featured project · 2022</span>
+            <h1>Gayoe Apps</h1>
+            <p>A convenient way to browse and order food and drinks on mobile.</p>
+          </div>
+
+          <div class="row gy-4 align-items-start">
             <div class="col-lg-8">
-              <div class="portfolio-details-slider swiper">
-                <div class="swiper-wrapper align-items-center">
-                  <div
-                    class="swiper-slide d-flex justify-content-center align-items-center"
-                  >
-                    <img src="assets/img/Mobile-Apps/loginpage.png" alt="" width="300px"  />
+              <div
+                class="portfolio-details-slider project-gallery mobile-project-gallery swiper"
+                role="region"
+                aria-roledescription="carousel"
+                aria-label="Gayoe Apps project gallery"
+              >
+                <div class="swiper-wrapper">
+                  <div class="swiper-slide">
+                    <figure class="project-gallery-figure">
+                      <img src="assets/img/Mobile-Apps/loginpage.webp" alt="Gayoe Apps login screen" />
+                      <figcaption>Sign in to Gayoe Apps</figcaption>
+                    </figure>
                   </div>
-                  <div
-                    class="swiper-slide d-flex justify-content-center align-items-center"
-                  >
-                    <img
-                      src="assets/img/Mobile-Apps/productdetails.png"
-                      alt="" width="300px" 
-                    />
+                  <div class="swiper-slide">
+                    <figure class="project-gallery-figure">
+                      <img src="assets/img/Mobile-Apps/productdetails.webp" alt="Gayoe Apps product details screen" />
+                      <figcaption>Explore menu items</figcaption>
+                    </figure>
                   </div>
-                  <div
-                    class="swiper-slide d-flex justify-content-center align-items-center"
-                  >
-                    <img src="assets/img/Mobile-Apps/Payment.png" alt="" width="300px"  />
+                  <div class="swiper-slide">
+                    <figure class="project-gallery-figure">
+                      <img src="assets/img/Mobile-Apps/Payment.webp" alt="Gayoe Apps payment screen" />
+                      <figcaption>Complete an order</figcaption>
+                    </figure>
                   </div>
                 </div>
                 <div class="swiper-pagination"></div>
@@ -156,35 +162,52 @@
 
             <div class="col-lg-4">
               <div class="portfolio-info">
-                <h3>Project information</h3>
-                <ul>
-                  <li><strong>Category</strong>: Mobile Apps</li>
-                  <li><strong>Project date</strong>: 15 December, 2022</li>
-                  <li>
-                    <strong>Repository Github</strong>: <br /><a
-                      href="https://bit.ly/Github-GayoeApps"
-                      target="_blank"
-                      >https://bit.ly/Github-GayoeApps</a
-                    >
-                  </li>
-                  <li>
-                    <strong>Download Apk</strong>: <br /><a
+                  <span class="project-card-kicker">At a glance</span>
+                  <h2>Project details</h2>
+                  <ul class="project-facts">
+                    <li><span>Category</span><strong>Mobile app</strong></li>
+                    <li><span>Stack</span><strong>React Native &amp; Express.js</strong></li>
+                    <li><span>Project date</span><strong>15 Dec 2022</strong></li>
+                </ul>
+                  <div class="project-actions">
+                    <a
+                      class="project-action project-action-primary"
                       href="https://bit.ly/gayoeapps"
                       target="_blank"
-                      >https://bit.ly/gayoeapps</a
+                      rel="noopener noreferrer"
                     >
-                  </li>
-                </ul>
+                      <span>Download Android app</span>
+                      <i class="bx bx-download" aria-hidden="true"></i>
+                    </a>
+                    <a
+                      class="project-action"
+                      href="https://bit.ly/Github-GayoeApps"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <span>View source code</span>
+                      <i class="bx bxl-github" aria-hidden="true"></i>
+                    </a>
+                  </div>
               </div>
-              <div class="portfolio-description">
-                <h2>Mobile Apps Project</h2>
+              </div>
+            </div>
+
+            <div class="portfolio-description">
+              <div>
+                <span class="project-card-kicker">About the project</span>
+                <h2>Ordering from your phone, made easy.</h2>
                 <p>
-                  Gayoe Apps is a service for order food and beverages. Customer
-                  can simply register, login, see products, order, see order
-                  history, edit their profile, etc. Build with React Native and
-                  Exrpress Js
+                  Gayoe Apps is a food and beverage ordering app built with React
+                  Native and Express.js. Customers can browse products, place
+                  orders, check order history, and manage their profile.
                 </p>
               </div>
+              <ul class="project-highlights" aria-label="App features">
+                <li><i class="bx bx-check" aria-hidden="true"></i> Browse products</li>
+                <li><i class="bx bx-check" aria-hidden="true"></i> Place orders</li>
+                <li><i class="bx bx-check" aria-hidden="true"></i> Order history</li>
+              </ul>
             </div>
           </div>
         </div>
@@ -197,7 +220,7 @@
     <footer id="footer">
       <div class="container">
         <div class="copyright">
-          &copy; Copyright <strong><span>2023</span></strong>
+          &copy; Copyright <strong><span class="current-year"></span></strong>
         </div>
       </div>
     </footer>

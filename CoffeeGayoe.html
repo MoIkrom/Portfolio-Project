@@ -4,13 +4,16 @@
     <meta charset="utf-8" />
     <meta content="width=device-width, initial-scale=1.0" name="viewport" />
 
-    <title>React Js - Portfolio Details</title>
-    <meta content="" name="description" />
+    <title>Coffee Gayoe | Project Case Study - Muhammad Ikram</title>
+    <meta
+      name="description"
+      content="Explore Coffee Gayoe, a React-based coffee shop ordering website with online, dine-in, and takeaway options."
+    />
     <meta content="" name="keywords" />
 
     <!-- Favicons -->
-    <link href="assets/img/favicon.png" rel="icon" />
-    <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon" />
+    <link href="assets/img/favicon.svg" rel="icon" type="image/svg+xml" />
+    <link href="assets/img/apple-touch-icon.webp" rel="apple-touch-icon" />
 
     <!-- Google Fonts -->
     <link
@@ -34,7 +37,6 @@
       rel="stylesheet"
     />
     <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet" />
-
     <!-- Template Main CSS File -->
     <link href="assets/css/style.css" rel="stylesheet" />
 
@@ -46,7 +48,7 @@
   ======================================================== -->
   </head>
 
-  <body>
+  <body class="project-detail-page">
     <!-- ======= Mobile nav toggle button ======= -->
     <i class="bi bi-list mobile-nav-toggle d-xl-none"></i>
 
@@ -55,7 +57,7 @@
       <div class="d-flex flex-column">
         <div class="profile">
           <img
-            src="assets/img/FotoProfile.png"
+            src="assets/img/FotoProfile.webp"
             alt=""
             class="img-fluid rounded-circle"
           />
@@ -94,16 +96,7 @@
           </div>
         </div>
 
-        <h2
-          style="
-            color: azure;
-            font-size: larger;
-            padding-top: 150px;
-            padding-left: 7px;
-          "
-        >
-          React Js & Fullstack Project
-        </h2>
+        <p class="project-sidebar-label">Project case study</p>
         <!-- <nav id="navbar" class="nav-menu navbar">
           <ul>
             <li>
@@ -136,10 +129,11 @@
       <section id="breadcrumbs" class="breadcrumbs">
         <div class="container">
           <div class="d-flex justify-content-between align-items-center">
-            <h2>Portfolio Details</h2>
+            <h2>Coffee Gayoe</h2>
             <ol>
               <li><a href="index.html">Home</a></li>
-              <li>Portfolio Details</li>
+              <li><a href="index.html#portfolio">Portfolio</a></li>
+              <li>Coffee Gayoe</li>
             </ol>
           </div>
         </div>
@@ -149,26 +143,39 @@
       <!-- ======= Portfolio Details Section ======= -->
       <section id="portfolio-details" class="portfolio-details">
         <div class="container">
-          <div class="row gy-4">
+          <div class="project-intro">
+            <span class="project-eyebrow">Featured project · 2022</span>
+            <h1>Coffee Gayoe</h1>
+            <p>A welcoming online ordering experience for a coffee shop.</p>
+          </div>
+
+          <div class="row gy-4 align-items-start">
             <div class="col-lg-8">
-              <div class="portfolio-details-slider swiper">
-                <div class="swiper-wrapper align-items-center">
-                  <div
-                    class="swiper-slide d-flex justify-content-center align-items-center"
-                  >
-                    <img src="assets/img/CoffeeGayoe/1.png" alt="" width="600px" />
+              <div
+                class="portfolio-details-slider project-gallery swiper"
+                role="region"
+                aria-roledescription="carousel"
+                aria-label="Coffee Gayoe project gallery"
+              >
+                <div class="swiper-wrapper">
+                  <div class="swiper-slide">
+                    <figure class="project-gallery-figure project-gallery-photo">
+                      <img
+                        src="assets/img/CoffeeGayoe/coffee-gayoe-hero.png"
+                        alt="Coffee Gayoe's live homepage featuring a freshly made latte"
+                      />
+                      <figcaption>Homepage</figcaption>
+                    </figure>
                   </div>
-
-                  <div
-                    class="swiper-slide d-flex justify-content-center align-items-center"
-                  >
-                    <img src="assets/img/CoffeeGayoe/2.png" alt="" width="600px" />
-                  </div>
-
-                  <div
-                    class="swiper-slide d-flex justify-content-center align-items-center"
-                  >
-                    <img src="assets/img/CoffeeGayoe/3.png" alt="" width="600px" />
+                  <div class="swiper-slide">
+                    <figure class="project-gallery-figure project-gallery-photo">
+                      <img
+                        src="assets/img/CoffeeGayoe/coffee-gayoe-login.webp"
+                        alt="Coffee and pastries served at a wooden cafe table"
+                        loading="lazy"
+                      />
+                      <figcaption>Made for a better coffee break</figcaption>
+                    </figure>
                   </div>
                 </div>
                 <div class="swiper-pagination"></div>
@@ -177,38 +184,50 @@
 
             <div class="col-lg-4">
               <div class="portfolio-info">
-                <h3>Project information</h3>
-                <ul>
-                  <li><strong>Category</strong>: React Js</li>
-                  <li><strong>Project date</strong>: 26 October 2022</li>
-                  <li>
-                    <strong>Repository Github</strong>: <br /><a
-                      href="https://bit.ly/Github-CoffeeGayoe"
-                      target="_blank"
-                      >https://bit.ly/Github-CoffeeGayoe</a
-                    >
-                  </li>
-                  <li>
-                    <strong>Project URL</strong>:
-                    <br />
-                    <a
-                      href="https://coffee-gayoe-app.vercel.app/"
-                      target="_blank"
-                      >https://coffee-gayoe-app.vercel.app/</a
-                    >
-                  </li>
+                <span class="project-card-kicker">At a glance</span>
+                <h2>Project details</h2>
+                <ul class="project-facts">
+                  <li><span>Category</span><strong>React.js</strong></li>
+                  <li><span>Project date</span><strong>26 Oct 2022</strong></li>
                 </ul>
-              </div>
-              <div class="portfolio-description">
-                <h2>This is an example of portfolio using React Js</h2>
-                <p>
-                  In this project, I created a website-based Coffee Gayoe by
-                  using React Js , where customers can order food or drinks
-                  online and practically without leaving the house. Customers
-                  can also order to dine in or take away.
-                </p>
+                <div class="project-actions">
+                  <a
+                    class="project-action project-action-primary"
+                    href="https://coffee-gayoe-app.vercel.app/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <span>Visit live website</span>
+                    <i class="bx bx-up-right-arrow-alt" aria-hidden="true"></i>
+                  </a>
+                  <a
+                    class="project-action"
+                    href="https://bit.ly/Github-CoffeeGayoe"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <span>View source code</span>
+                    <i class="bx bxl-github" aria-hidden="true"></i>
+                  </a>
+                </div>
               </div>
             </div>
+          </div>
+
+          <div class="portfolio-description">
+            <div>
+              <span class="project-card-kicker">About the project</span>
+              <h2>Good coffee, made easy to order.</h2>
+              <p>
+                Coffee Gayoe is a React-based website that lets customers order
+                food and drinks online, with the option to dine in or take away.
+              </p>
+            </div>
+            <ul class="project-highlights" aria-label="Ordering options">
+              <li><i class="bx bx-check" aria-hidden="true"></i> Online ordering</li>
+              <li><i class="bx bx-check" aria-hidden="true"></i> Dine in</li>
+              <li><i class="bx bx-check" aria-hidden="true"></i> Takeaway</li>
+            </ul>
           </div>
         </div>
       </section>
@@ -219,7 +238,7 @@
     <footer id="footer">
       <div class="container">
         <div class="copyright">
-          &copy; Copyright <strong><span>2023</span></strong>
+          &copy; Copyright <strong><span class="current-year"></span></strong>
         </div>
       </div>
     </footer>

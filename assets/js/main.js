@@ -20,6 +20,34 @@
   }
 
   /**
+   * Updates the age based on the user's current date.
+   */
+  const updateDynamicAge = () => {
+    const ageElement = select('#dynamic-age')
+    if (!ageElement) return
+
+    const [birthYear, birthMonth, birthDay] = ageElement
+      .getAttribute('data-birthdate')
+      .split('-')
+      .map(Number)
+    const today = new Date()
+    let age = today.getFullYear() - birthYear
+    const birthdayPassed =
+      today.getMonth() + 1 > birthMonth ||
+      (today.getMonth() + 1 === birthMonth && today.getDate() >= birthDay)
+
+    if (!birthdayPassed) age -= 1
+    ageElement.textContent = age
+  }
+
+  updateDynamicAge()
+
+  const currentYear = new Date().getFullYear()
+  select('#footer .current-year', true).forEach((yearElement) => {
+    yearElement.textContent = currentYear
+  })
+
+  /**
    * Easy event listener function
    */
   const on = (type, el, listener, all = false) => {
@@ -58,7 +86,23 @@
     })
   }
   window.addEventListener('load', navbarlinksActive)
-  onscroll(document, navbarlinksActive)
+  let scrollTicking = false
+  const onScrollUpdate = () => {
+    if (scrollTicking) return
+    scrollTicking = true
+    window.requestAnimationFrame(() => {
+      navbarlinksActive()
+      if (backtotop) {
+        if (window.scrollY > 100) {
+          backtotop.classList.add('active')
+        } else {
+          backtotop.classList.remove('active')
+        }
+      }
+      scrollTicking = false
+    })
+  }
+  onscroll(document, onScrollUpdate)
 
   /**
    * Scrolls to an element with header offset
@@ -76,15 +120,7 @@
    */
   let backtotop = select('.back-to-top')
   if (backtotop) {
-    const toggleBacktotop = () => {
-      if (window.scrollY > 100) {
-        backtotop.classList.add('active')
-      } else {
-        backtotop.classList.remove('active')
-      }
-    }
-    window.addEventListener('load', toggleBacktotop)
-    onscroll(document, toggleBacktotop)
+    window.addEventListener('load', onScrollUpdate)
   }
 
   /**
@@ -191,55 +227,61 @@
   /**
    * Initiate portfolio lightbox 
    */
-  const portfolioLightbox = GLightbox({
-    selector: '.portfolio-lightbox'
-  });
+  if (typeof GLightbox === 'function') {
+    GLightbox({
+      selector: '.portfolio-lightbox'
+    });
+  }
 
   /**
    * Portfolio details slider
    */
-  new Swiper('.portfolio-details-slider', {
-    speed: 400,
-    loop: true,
-    autoplay: {
-      delay: 5000,
-      disableOnInteraction: false
-    },
-    pagination: {
-      el: '.swiper-pagination',
-      type: 'bullets',
-      clickable: true
-    }
-  });
+  if (document.querySelector('.portfolio-details-slider') && typeof Swiper === 'function') {
+    new Swiper('.portfolio-details-slider', {
+      speed: 400,
+      loop: true,
+      autoplay: {
+        delay: 5000,
+        disableOnInteraction: false
+      },
+      pagination: {
+        el: '.swiper-pagination',
+        type: 'bullets',
+        clickable: true
+      }
+    });
+  }
 
   /**
    * Testimonials slider
    */
-  new Swiper('.testimonials-slider', {
-    speed: 600,
-    loop: true,
-    autoplay: {
-      delay: 5000,
-      disableOnInteraction: false
-    },
-    slidesPerView: 'auto',
-    pagination: {
-      el: '.swiper-pagination',
-      type: 'bullets',
-      clickable: true
-    },
-    breakpoints: {
-      320: {
-        slidesPerView: 1,
-        spaceBetween: 20
+  if (document.querySelector('.testimonials-slider') && typeof Swiper === 'function') {
+    new Swiper('.testimonials-slider', {
+      speed: 600,
+      loop: true,
+      autoplay: {
+        delay: 5000,
+        disableOnInteraction: false
       },
+      slidesPerView: 'auto',
+      pagination: {
+        el: '.swiper-pagination',
+        type: 'bullets',
+        clickable: true
+      },
+      breakpoints: {
+        320: {
+          slidesPerView: 1,
+          spaceBetween: 20
+        },
 
-      1200: {
-        slidesPerView: 3,
-        spaceBetween: 20
+        1200: {
+          slidesPerView: 3,
+          spaceBetween: 20
+        }
       }
-    }
-  });
+    });
+  }
 
   /**
    * Animation on scroll
@@ -256,6 +298,8 @@
   /**
    * Initiate Pure Counter 
    */
-  new PureCounter();
+  if (typeof PureCounter === 'function') {
+    new PureCounter();
+  }
 
 })()
